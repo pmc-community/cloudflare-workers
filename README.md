@@ -7,3 +7,7 @@ The folder hs contains the code for a Clouflare worker used to integrate HubSpot
 # Documentation
 - Technical docs can be found [here](https://deepwiki.com/pmc-community/cloudflare-workers)
 - MCP connector:  https://gitmcp.io/pmc-community/cloudflare-workers
+
+# Collaboration
+This repo does not accept pull requests. Whoever may be interested for collaborating to further develop the backend templates should contact me at office@pmc-expert.com to get access to the source code base.
+
