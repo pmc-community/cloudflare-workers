@@ -2,6 +2,7 @@
 	"compilerOptions": {
 		"allowJs": true,
 		"allowSyntheticDefaultImports": true,
+		"ignoreDeprecations":"6.0",
 		"baseUrl": "src",
 		"declaration": true,
 		"sourceMap": true,
